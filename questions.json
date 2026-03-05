@@ -1,0 +1,27 @@
+[[
+  {
+    "id": "isFemale",
+    "question": "Is the character female?",
+    "valueIfYes": true
+  },
+  {
+    "id": "isMale",
+    "question": "Is the character male?",
+    "valueIfYes": true
+  },
+  {
+    "id": "isFromGenshinImpact",
+    "question": "Is the character from Genshin Impact?",
+    "valueIfYes": true
+  },
+  {
+    "id": "isCommunist",
+    "question": "Is the character associated with communism?",
+    "valueIfYes": true
+  },
+  {
+    "id": "isHistoricalFigure",
+    "question": "Is this a historical figure?",
+    "valueIfYes": true
+  }
+]]

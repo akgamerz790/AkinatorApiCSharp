@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Karl Marx",
+    "isFemale": false,
+    "isMale": true,
+    "isFromGenshinImpact": false,
+    "isCommunist": true,
+    "isHistoricalFigure": true
+  },
+  {
+    "name": "Vladimir Lenin",
+    "isFemale": false,
+    "isMale": true,
+    "isFromGenshinImpact": false,
+    "isCommunist": true,
+    "isHistoricalFigure": true
+  },
+  {
+    "name": "Raiden Shogun",
+    "isFemale": true,
+    "isMale": false,
+    "isFromGenshinImpact": true,
+    "isCommunist": false,
+    "isHistoricalFigure": false
+  }
+]
